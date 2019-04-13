@@ -1,4 +1,4 @@
-<?php
+`<?php
 // HTTP
 define('HTTP_SERVER', 'http://oc-test.loc/');
 
@@ -25,4 +25,4 @@ define('DB_USERNAME', 'root');
 define('DB_PASSWORD', 'demo1234');
 define('DB_DATABASE', 'teststore');
 define('DB_PORT', '3306');
-define('DB_PREFIX', 'oc_');
+define('DB_PREFIX', 'oc_');`
